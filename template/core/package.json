@@ -1,0 +1,74 @@
+{
+  "name": "@nuxoblivius/v-dom",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "exports": {
+    "./VElement": {
+      "import": "./dist/interface/nodes/VElement.js",
+      "types": "./dist/interface/nodes/VElement.d.ts"
+    },
+    "./VText": {
+      "import": "./dist/interface/nodes/VText.js",
+      "types": "./dist/interface/nodes/VText.d.ts"
+    },
+    "./Widget": {
+      "import": "./dist/interface/nodes/Widget.js",
+      "types": "./dist/interface/nodes/Widget.d.ts"
+    },
+    "./VField": {
+      "import": "./dist/interface/nodes/VField.js",
+      "types": "./dist/interface/nodes/VField.d.ts"
+    },
+    "./VForm": {
+      "import": "./dist/interface/nodes/VForm.js",
+      "types": "./dist/interface/nodes/VForm.d.ts"
+    },
+    "./VFragment": {
+      "import": "./dist/interface/nodes/VFragment.js",
+      "types": "./dist/interface/nodes/VFragment.d.ts"
+    },
+    "./VNodeRender": {
+      "import": "./dist/interface/VNodeRender.js",
+      "types": "./dist/interface/VNodeRender.d.ts"
+    },
+    "./Memo": {
+      "import": "./dist/interface/Memo.js",
+      "types": "./dist/interface/Memo.d.ts"
+    },
+    "./Computed": {
+      "import": "./dist/interface/Computed.js",
+      "types": "./dist/interface/Computed.d.ts"
+    },
+    "./Property": {
+      "import": "./dist/interface/Property.js",
+      "types": "./dist/interface/Property.d.ts"
+    },
+    "./IWidgetController": {
+      "import": "./dist/domain/interface/IWidgetController.js",
+      "types": "./dist/domain/interface/IWidgetController.d.ts"
+    },
+    "./IWidgetScope": {
+      "import": "./dist/domain/interface/IWidgetScope.js",
+      "types": "./dist/domain/interface/IWidgetScope.d.ts"
+    },
+    "./interface/IVFabricRender": {
+      "import": "./dist/domain/interface/IVRenderFabric.js",
+      "types": "./dist/domain/interface/IVRenderFabric.d.ts"
+    },
+    "./VNode": {
+      "import": "./dist/interface/nodes/VNode.js",
+      "types": "./dist/interface/nodes/VNode.d.ts"
+    },
+    "./interface/VNode": {
+      "import": "./dist/domain/interface/IVNode.js",
+      "types": "./dist/domain/interface/IVNode.d.ts"
+    },
+    "./interface/VNodeModule": {
+      "import": "./dist/domain/interface/INodeModule.js",
+      "types": "./dist/domain/interface/INodeModule.d.ts"
+    }
+  }
+}

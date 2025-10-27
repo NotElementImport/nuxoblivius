@@ -1,0 +1,12 @@
+{
+  "name": "@nuxoblivius/router",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@nuxoblivius/v-dom": "^1.0.0"
+  },
+  "exports": {}
+}

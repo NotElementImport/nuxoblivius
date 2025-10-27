@@ -1,0 +1,38 @@
+{
+  "name": "@nuxoblivius/core",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "NotElementImport",
+  "type": "module",
+  "exports": {
+    "./ObservableRef": {
+      "import": "./dist/interface/ObservableRef.js",
+      "types": "./dist/interface/ObservableRef.d.ts"
+    },
+    "./ObservableRef?api=shallow": {
+      "import": "./dist/application/service/ObservableRef.js",
+      "types": "./dist/application/service/ObservableRef.d.ts"
+    },
+    "./ObservableRef?api=deep": {
+      "import": "./dist/application/service/DeepObservableRef.js",
+      "types": "./dist/application/service/DeepObservableRef.d.ts"
+    },
+    "./ObservableRef?api=interface": {
+      "import": "./dist/domain/interface/IObservableRef.js",
+      "types": "./dist/domain/interface/IObservableRef.d.ts"
+    },
+    "./interface/IObservable": {
+      "import": "./dist/domain/interface/IObservable.js",
+      "types": "./dist/domain/interface/IObservable.d.ts"
+    },
+    "./utils/Observable": {
+      "import": "./dist/utils/Observable.js",
+      "types": "./dist/utils/Observable.d.ts"
+    },
+    "./domain/Ref": {
+      "import": "./dist/domain/valueObject/Ref.js",
+      "types": "./dist/domain/valueObject/Ref.d.ts"
+    }
+  }
+}

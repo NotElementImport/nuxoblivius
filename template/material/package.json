@@ -1,0 +1,60 @@
+{
+  "name": "@nuxoblivius/material",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@nuxoblivius/v-dom": "^1.0.0"
+  },
+  "exports": {
+    "./App": {
+      "default": "./dist/AppWidget.js",
+      "types": "./dist/AppWidget.d.ts"
+    },
+    "./Alert": {
+      "default": "./dist/widgets/AlertWidget.js",
+      "types": "./dist/widgets/AlertWidget.d.ts"
+    },
+    "./Card": {
+      "default": "./dist/widgets/CardWidget.js",
+      "types": "./dist/widgets/CardWidget.d.ts"
+    },
+    "./Button": {
+      "default": "./dist/widgets/ButtonWidget.js",
+      "types": "./dist/widgets/ButtonWidget.d.ts"
+    },
+    "./Spinner": {
+      "default": "./dist/widgets/SpinnerWidget.js",
+      "types": "./dist/widgets/SpinnerWidget.d.ts"
+    },
+    "./Row": {
+      "default": "./dist/layout/RowWidget.js",
+      "types": "./dist/layout/RowWidget.d.ts"
+    },
+    "./Column": {
+      "default": "./dist/layout/ColumnWidget.js",
+      "types": "./dist/layout/ColumnWidget.d.ts"
+    },
+    "./Center": {
+      "default": "./dist/layout/CenterWidget.js",
+      "types": "./dist/layout/CenterWidget.d.ts"
+    },
+    "./Revaiver": {
+      "default": "./dist/widgets/RevaiverWidget.js",
+      "types": "./dist/widgets/RevaiverWidget.d.ts"
+    },
+    "./Icon": {
+      "default": "./dist/widgets/IconWidget.js",
+      "types": "./dist/widgets/IconWidget.d.ts"
+    },
+    "./Properties": {
+      "default": "./dist/utils/Variables.js",
+      "types": "./dist/utils/Variables.d.ts"
+    },
+    "./styles": {
+      "default": "./dist/css/main.css"
+    }
+  }
+}

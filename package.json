@@ -1,0 +1,24 @@
+{
+  "name": "@nuxoblivius/root",
+  "version": "1.0.0",
+  "license": "ISC",
+  "author": "NotElementImport",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "build:core": "npx tsc -p ./core/tsconfig.json",
+    "build:reactivity": "npx tsc -p ./reactivity/tsconfig.json",
+    "build:vdom": "npx tsc -p ./template/core/tsconfig.json",
+    "build:vdom/node": "npx tsc -p ./template/node/tsconfig.json",
+    "build:material": "npx tsc -p ./template/material/tsconfig.json",
+    "build": "npm run build:core && npm run build:reactivity && npm run build:vdom && npm run build:vdom/node && npm run build:material",
+    "test": "node --test ./unit.test.js",
+    "start": "npm run build; npm run test"
+  },
+  "dependencies": {
+    "typescript": "^5.8.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.1"
+  }
+}

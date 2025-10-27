@@ -1,0 +1,17 @@
+{
+  "name": "@nuxoblivius/reactivity",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@nuxoblivius/core": "^1.0.0"
+  },
+  "exports": {
+    ".": {
+      "import": "./dist/interface/Reactive.js",
+      "types": "./dist/interface/Reactive.d.ts"
+    }
+  }
+}

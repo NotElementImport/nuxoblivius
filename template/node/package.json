@@ -1,0 +1,17 @@
+{
+  "name": "@nuxoblivius/v-dom-node",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@nuxoblivius/v-dom": "^1.0.0"
+  },
+  "exports": {
+    ".": {
+      "import": "./dist/NodeRender.js",
+      "types": "./dist/NodeRender.d.ts"
+    }
+  }
+}
